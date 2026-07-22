@@ -10,14 +10,14 @@ Although inspired by commercial virtual assistants, Jarvis Clone is an education
 
 Technologies Used:
 
-    Python
-    SpeechRecognition
-    pyttsx3 (Text-to-Speech)
-    pywhatkit
-    Wikipedia API
-    OS Automation
-    Datetime
-    Webbrowser
-    Object-Oriented Programming (OOP)
-    API Integration
-    Voice Recognition
+1. Python
+2. SpeechRecognition
+3. pyttsx3 (Text-to-Speech)
+4. pywhatkit
+5. Wikipedia API
+6. OS Automation
+7. Datetime
+8. Webbrowser
+9. Object-Oriented Programming (OOP)
+10. API Integration
+11. Voice Recognition
